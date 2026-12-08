@@ -1,0 +1,11 @@
+map,algorithm,moves,expanded_cells,median_ms
+small,Wavefront,19,180,0.297
+small,A*,19,88,0.576
+big,Wavefront,2233,43188,65.058
+big,A*,2233,43092,243.622
+random_10,Wavefront,15,1400,1.607
+random_10,A*,15,97,0.634
+random_20,Wavefront,9,1425,1.681
+random_20,A*,9,10,0.195
+random_30,Wavefront,23,1398,1.775
+random_30,A*,23,156,0.932
