@@ -1,5 +1,7 @@
 # Wavefront Path Planning — SBES 252
 
+New to the project? Read the [Project Guide](PROJECT_GUIDE.md) for setup, file structure, assignment and bonus details, verification status, limitations, and the team GitHub workflow.
+
 ## Required assignment
 The original wavefront implementation uses eight equally weighted neighboring moves, in the order specified in the assignment. Coordinates are 1-based. The core algorithm is independent of the GUI and comparison code.
 
