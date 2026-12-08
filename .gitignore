@@ -1,0 +1,10 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+bonus_outputs/
+gui_map_*.txt
+gui_map_*.png

@@ -1,0 +1,4 @@
+small maze: reference values, trajectory and exported files PASS
+big maze: reference values, trajectory and exported files PASS
+Random tests: 2000/2000 PASS; empty paths: 1083
+Edge cases: PASS
